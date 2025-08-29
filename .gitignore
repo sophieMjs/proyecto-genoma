@@ -1,0 +1,15 @@
+# ejecutables y compilados
+*.o
+*.out
+*.exe
+*.gch
+programa
+mi_programa
+entrega1
+.vscode/
+.idea/
+.DS_Store
+.claude/
+.cursor/
+CLAUDE.md
+AGENTS.md
