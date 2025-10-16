@@ -5,16 +5,14 @@
 #include <list>
 #include "Genoma.h"
 
-
-class Comando {
+class Comando
+{
 public:
-
     // Constructor
     std::string comando;
     Comando();
     void AyudasPorComando(std::string comandoAuxilio);
     void MontarAyuda();
-   
 };
 
 #endif

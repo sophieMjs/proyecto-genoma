@@ -15,7 +15,7 @@ ArchivoFasta::ArchivoFasta() {}
 
 Genoma ArchivoFasta::CargarArchivo(){
     Genoma genoma;
-    std::ifstream file(nombreArchivo);
+    std::ifstream file(nombreArchivo+ ".fa"+".txt");
  
     if (!file.is_open())
     {
@@ -84,7 +84,7 @@ void ArchivoFasta::GuardarArchivo(const Genoma& g) {
         return;
     }
 
-    std::ofstream out(nombreArchivo);
+    std::ofstream out(nombreArchivo + ".fa");
     if (!out.is_open()) {
         std::cerr << "Error guardando en " << nombreArchivo << std::endl;
         return;
@@ -108,7 +108,7 @@ void ArchivoFasta::GuardarArchivo(const Genoma& g) {
     }
 
     out.close();
-    std::cout << "Las secuencias han sido guardadas " << nombreArchivo << std::endl;
+    std::cout << "Las secuencias han sido guardadas " << nombreArchivo << ".fa"<< std::endl;
 }
 
 

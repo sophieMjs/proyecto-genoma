@@ -5,17 +5,17 @@
 #include <list>
 #include "Secuencia.h"
 
-class Secuencia {
+class Secuencia
+{
 public:
     std::string nombreS;
-    std::list <char> bases; 
+    std::list<char> bases;
     int anchoBase;
     bool completa;
 
-
     Secuencia();
     Secuencia(std::string nombreS, std::list<char> bases, int anchoBase, bool completa);
-    void CantidadBases(const Secuencia& c);
+    void CantidadBases(const Secuencia &c);
 };
 
 #endif

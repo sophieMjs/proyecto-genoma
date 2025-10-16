@@ -4,16 +4,14 @@
 #include <string>
 #include <list>
 
-
-class ArchivoFasta {
-    public:
+class ArchivoFasta
+{
+public:
     std::string nombreArchivo;
     ArchivoFasta();
     ArchivoFasta(std::string nombreArchivo);
     Genoma CargarArchivo();
-    void GuardarArchivo(const Genoma& g);
+    void GuardarArchivo(const Genoma &g);
 };
-
-
 
 #endif
