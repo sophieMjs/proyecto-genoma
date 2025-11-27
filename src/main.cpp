@@ -94,7 +94,21 @@ int main()
             ss >> comando >> archivo;
             genoma.Decodificar(archivo);
         }
-
+        else if(entrada.find("ruta_mas_corta")==0){
+            std::stringstream ss(entrada);
+            std::string comando, nombreSec;
+            int i, j, x, y;
+            ss >> comando >> nombreSec >> i >> j >> x >> y;
+            genoma.RutaMasCorta(nombreSec, i, j, x, y);
+        }
+        else if(entrada.find("base_remota")==0){
+            std::stringstream ss(entrada);
+            std::string comando, nombreSec;
+            int i, j;
+            ss >> comando >> nombreSec >> i >> j;
+            genoma.BaseRemota(nombreSec, i, j); 
+        }
+                
         std::cout << "$ ";
         std::getline(std::cin, entrada);
     }

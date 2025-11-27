@@ -9,13 +9,14 @@
 
 ArchivoFasta::ArchivoFasta(std::string nombreAr)
 {
+    
      nombreArchivo = "data/" + nombreAr;
 }
 ArchivoFasta::ArchivoFasta() {}
 
 Genoma ArchivoFasta::CargarArchivo(){
     Genoma genoma;
-    std::ifstream file(nombreArchivo+ ".fa"+".txt");
+    std::ifstream file(nombreArchivo+".txt");
  
     if (!file.is_open())
     {
@@ -108,7 +109,8 @@ void ArchivoFasta::GuardarArchivo(const Genoma& g) {
     }
 
     out.close();
-    std::cout << "Las secuencias han sido guardadas " << nombreArchivo << ".fa"<< std::endl;
+    std::cout << "Las secuencias han sido guardadas " << nombreArchivo << std::endl;
 }
+
 
 
